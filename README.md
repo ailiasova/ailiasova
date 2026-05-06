@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Alika
 
-<!--
-**ailiasova/ailiasova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer based in Winterthur, Switzerland 🇨🇭
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a frontend developer with 5+ years of experience, focused on building clean, performant and user-friendly interfaces.
+I enjoy crafting thoughtful UI and working closely with designers to find the best possible solutions — balancing aesthetics, usability and performance.
+
+## Tech stack
+
+JavaScript, TypeScript
+React, Next.js
+*Tailwind CSS, shadcn/ui
+Zustand, React Query (TanStack Query), GraphQL
+Cypress
+Vercel
+Sanity Studio, DatoCMS
+
+## Working style
+
+* Strong team collaboration and communication
+* Close partnership with designers
+* Focus on clean, maintainable code
+* Experience with code reviews and mentoring junior developers
+
+## Let's connect
+- [LinkedIn](https://www.linkedin.com/in/alika-iliasova-036232174/)
+- Email: aliie.iliasova@gmail.com
+
