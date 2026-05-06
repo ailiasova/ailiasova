@@ -9,13 +9,13 @@ I enjoy crafting thoughtful UI and working closely with designers to find the be
 
 ## Tech stack
 
-JavaScript, TypeScript
-React, Next.js
-*Tailwind CSS, shadcn/ui
-Zustand, React Query (TanStack Query), GraphQL
-Cypress
-Vercel
-Sanity Studio, DatoCMS
+- JavaScript, TypeScript
+- React, Next.js
+- Tailwind CSS, shadcn/ui
+- Zustand, React Query (TanStack Query), GraphQL
+- Cypress
+- Vercel
+- Sanity Studio, DatoCMS
 
 ## Working style
 
